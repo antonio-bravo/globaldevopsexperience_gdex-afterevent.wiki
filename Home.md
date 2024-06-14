@@ -4,7 +4,6 @@
 - [Enable-CopilotVoucher](Enable-CopilotVoucher)
 
 ## 🧠 Braindumps
-
 - [Challenge1-Braindump](Challenge1-Braindump)
 - [Challenge2-Braindump](Challenge2-Braindump)
 - [Challenge3-Braindump](Challenge3-Braindump)
@@ -18,3 +17,4 @@
 - [Challenge3-Step-By-Step](Challenge3-Step-By-Step)
 - [Challenge4-Step-By-Step](Challenge4-Step-By-Step)
 - [Challenge5-Step-By-Step](Challenge5-Step-By-Step)
+- [Challenge6-Step-By-Step](Challenge6-Step-By-Step)
