@@ -1,7 +1,9 @@
 # Globoticket Platform Engineering Team Wiki
 
 ## 🧠 Braindumps
+
 - [Challenge1-Braindump](Challenge1-Braindump)
+- [Challenge2-Braindump](Challenge2-Braindump)
 
 
 ## 🎓 Step by Step Instructions
